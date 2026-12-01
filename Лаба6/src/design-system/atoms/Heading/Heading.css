@@ -1,0 +1,28 @@
+.ds-heading {
+  margin: 0;
+  color: var(--ds-color-text);
+  font-weight: var(--ds-font-weight-bold);
+  line-height: var(--ds-line-height-tight);
+}
+
+.ds-heading--sm {
+  font-size: var(--ds-font-size-sm);
+  font-weight: var(--ds-font-weight-medium);
+  color: var(--ds-color-text-muted);
+}
+
+.ds-heading--md {
+  font-size: var(--ds-font-size-md);
+}
+
+.ds-heading--lg {
+  font-size: var(--ds-font-size-lg);
+}
+
+.ds-heading--xl {
+  font-size: var(--ds-font-size-xl);
+}
+
+.ds-heading--2xl {
+  font-size: var(--ds-font-size-2xl);
+}

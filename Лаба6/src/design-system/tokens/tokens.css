@@ -1,0 +1,160 @@
+/*
+ * Дизайн-токени — єдине джерело візуальних констант.
+ * 1) palette  — сирі кольори (не використовуються в компонентах напряму);
+ * 2) semantic — значення, що мають сенс (surface, primary, danger…) — їх і використовують компоненти;
+ * 3) typography / spacing / radius / shadow / motion / size.
+ * Темна тема перевизначає лише семантичні токени.
+ */
+:root {
+  /* ---------- palette ---------- */
+  --ds-palette-white: #ffffff;
+  --ds-palette-gray-50: #f9fafb;
+  --ds-palette-gray-100: #f3f4f6;
+  --ds-palette-gray-200: #e5e7eb;
+  --ds-palette-gray-300: #d1d5db;
+  --ds-palette-gray-400: #9ca3af;
+  --ds-palette-gray-500: #6b7280;
+  --ds-palette-gray-600: #4b5563;
+  --ds-palette-gray-700: #374151;
+  --ds-palette-gray-800: #1f2937;
+  --ds-palette-gray-900: #111827;
+  --ds-palette-gray-950: #0b0f17;
+  --ds-palette-orange-100: #ffedd5;
+  --ds-palette-orange-400: #fb923c;
+  --ds-palette-orange-600: #ea580c;
+  --ds-palette-orange-700: #c2410c;
+  --ds-palette-orange-900: #7c2d12;
+  --ds-palette-orange-950: #431407;
+  --ds-palette-green-100: #dcfce7;
+  --ds-palette-green-400: #4ade80;
+  --ds-palette-green-700: #15803d;
+  --ds-palette-green-950: #052e16;
+  --ds-palette-yellow-100: #fef9c3;
+  --ds-palette-yellow-300: #fde047;
+  --ds-palette-yellow-800: #854d0e;
+  --ds-palette-yellow-950: #422006;
+  --ds-palette-red-100: #fee2e2;
+  --ds-palette-red-400: #f87171;
+  --ds-palette-red-700: #b91c1c;
+  --ds-palette-red-950: #450a0a;
+  --ds-palette-amber-500: #f59e0b;
+
+  /* ---------- semantic colors (light) ---------- */
+  --ds-color-bg: var(--ds-palette-gray-100);
+  --ds-color-surface: var(--ds-palette-white);
+  --ds-color-surface-muted: var(--ds-palette-gray-50);
+  --ds-color-text: var(--ds-palette-gray-900);
+  --ds-color-text-muted: var(--ds-palette-gray-500);
+  --ds-color-border: var(--ds-palette-gray-200);
+  --ds-color-border-strong: var(--ds-palette-gray-300);
+  --ds-color-primary: var(--ds-palette-orange-700);
+  --ds-color-primary-hover: var(--ds-palette-orange-900);
+  --ds-color-primary-soft: var(--ds-palette-orange-100);
+  --ds-color-on-primary: var(--ds-palette-white);
+  --ds-color-success: var(--ds-palette-green-700);
+  --ds-color-success-soft: var(--ds-palette-green-100);
+  --ds-color-warning: var(--ds-palette-yellow-800);
+  --ds-color-warning-soft: var(--ds-palette-yellow-100);
+  --ds-color-danger: var(--ds-palette-red-700);
+  --ds-color-danger-soft: var(--ds-palette-red-100);
+  --ds-color-neutral: var(--ds-palette-gray-700);
+  --ds-color-neutral-soft: var(--ds-palette-gray-200);
+  --ds-color-accent: var(--ds-palette-amber-500);
+  --ds-color-switch-off: var(--ds-palette-gray-300);
+  --ds-color-switch-thumb: var(--ds-palette-white);
+  --ds-color-row-hover: var(--ds-palette-orange-100);
+  --ds-color-focus: var(--ds-palette-orange-600);
+
+  /* ---------- typography ---------- */
+  --ds-font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ds-font-size-xs: 0.75rem;
+  --ds-font-size-sm: 0.875rem;
+  --ds-font-size-md: 1rem;
+  --ds-font-size-lg: 1.125rem;
+  --ds-font-size-xl: 1.5rem;
+  --ds-font-size-2xl: 1.875rem;
+  --ds-font-weight-regular: 400;
+  --ds-font-weight-medium: 500;
+  --ds-font-weight-semibold: 600;
+  --ds-font-weight-bold: 700;
+  --ds-line-height-tight: 1.2;
+  --ds-line-height-normal: 1.5;
+  --ds-letter-spacing-caps: 0.04em;
+
+  /* ---------- spacing (4px grid) ---------- */
+  --ds-space-0: 0;
+  --ds-space-1: 4px;
+  --ds-space-2: 8px;
+  --ds-space-3: 12px;
+  --ds-space-4: 16px;
+  --ds-space-5: 20px;
+  --ds-space-6: 24px;
+  --ds-space-8: 32px;
+  --ds-space-10: 40px;
+  --ds-space-12: 48px;
+
+  /* ---------- radius ---------- */
+  --ds-radius-sm: 6px;
+  --ds-radius-md: 8px;
+  --ds-radius-lg: 12px;
+  --ds-radius-full: 999px;
+
+  /* ---------- shadow ---------- */
+  --ds-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.06);
+  --ds-shadow-md: 0 1px 3px rgb(0 0 0 / 0.1), 0 1px 2px rgb(0 0 0 / 0.06);
+
+  /* ---------- motion ---------- */
+  --ds-duration-fast: 150ms;
+  --ds-duration-normal: 250ms;
+
+  /* ---------- sizes ---------- */
+  --ds-size-control-sm: 32px;
+  --ds-size-control-md: 40px;
+  --ds-size-control-lg: 48px;
+  --ds-size-page-max: 1200px;
+  --ds-size-column-sm: 180px;
+  --ds-size-column-md: 280px;
+  --ds-size-column-lg: 360px;
+  --ds-size-switch-width: 42px;
+  --ds-size-switch-height: 24px;
+  --ds-size-switch-thumb: 18px;
+  --ds-size-spinner-sm: 16px;
+  --ds-size-spinner-md: 32px;
+  --ds-size-spinner-lg: 48px;
+  --ds-size-border: 1px;
+  --ds-size-accent-border: 4px;
+  --ds-size-map-height: 360px;
+  --ds-size-table-max-height: 600px;
+
+  color-scheme: light;
+}
+
+/* ---------- semantic colors (dark) ---------- */
+:root[data-theme='dark'] {
+  --ds-color-bg: var(--ds-palette-gray-950);
+  --ds-color-surface: var(--ds-palette-gray-800);
+  --ds-color-surface-muted: var(--ds-palette-gray-900);
+  --ds-color-text: var(--ds-palette-gray-100);
+  --ds-color-text-muted: var(--ds-palette-gray-400);
+  --ds-color-border: var(--ds-palette-gray-700);
+  --ds-color-border-strong: var(--ds-palette-gray-600);
+  --ds-color-primary: var(--ds-palette-orange-400);
+  --ds-color-primary-hover: var(--ds-palette-orange-100);
+  --ds-color-primary-soft: var(--ds-palette-orange-950);
+  --ds-color-on-primary: var(--ds-palette-gray-950);
+  --ds-color-success: var(--ds-palette-green-400);
+  --ds-color-success-soft: var(--ds-palette-green-950);
+  --ds-color-warning: var(--ds-palette-yellow-300);
+  --ds-color-warning-soft: var(--ds-palette-yellow-950);
+  --ds-color-danger: var(--ds-palette-red-400);
+  --ds-color-danger-soft: var(--ds-palette-red-950);
+  --ds-color-neutral: var(--ds-palette-gray-200);
+  --ds-color-neutral-soft: var(--ds-palette-gray-700);
+  --ds-color-switch-off: var(--ds-palette-gray-600);
+  --ds-color-row-hover: var(--ds-palette-gray-700);
+  --ds-color-focus: var(--ds-palette-orange-400);
+  --ds-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+  --ds-shadow-md: 0 2px 6px rgb(0 0 0 / 0.45);
+
+  color-scheme: dark;
+}

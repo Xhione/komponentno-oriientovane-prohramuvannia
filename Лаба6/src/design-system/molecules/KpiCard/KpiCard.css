@@ -1,0 +1,25 @@
+.ds-kpi-card {
+  min-width: 0;
+  padding: var(--ds-space-4) var(--ds-space-5);
+  border: var(--ds-size-border) solid var(--ds-color-border);
+  border-left: var(--ds-size-accent-border) solid var(--ds-color-primary);
+  border-radius: var(--ds-radius-lg);
+  background: var(--ds-color-surface);
+  box-shadow: var(--ds-shadow-sm);
+}
+
+.ds-kpi-card__value {
+  margin: var(--ds-space-1) 0;
+  color: var(--ds-color-text);
+  font-size: var(--ds-font-size-2xl);
+  font-weight: var(--ds-font-weight-bold);
+  line-height: var(--ds-line-height-tight);
+}
+
+.ds-kpi-card__hint {
+  display: block;
+  margin-top: var(--ds-space-1);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

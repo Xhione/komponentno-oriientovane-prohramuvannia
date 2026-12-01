@@ -1,0 +1,25 @@
+/* Базові стилі документа — теж лише через токени. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--ds-color-bg);
+  color: var(--ds-color-text);
+  font-family: var(--ds-font-family);
+  font-size: var(--ds-font-size-md);
+  line-height: var(--ds-line-height-normal);
+  transition: background var(--ds-duration-normal), color var(--ds-duration-normal);
+}
+
+a {
+  color: var(--ds-color-primary);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ds-color-focus);
+  outline-offset: 2px;
+}

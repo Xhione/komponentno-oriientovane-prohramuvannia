@@ -1,0 +1,41 @@
+.ds-segmented {
+  display: inline-flex;
+  flex-wrap: wrap;
+  padding: var(--ds-space-1);
+  border: var(--ds-size-border) solid var(--ds-color-border);
+  border-radius: var(--ds-radius-lg);
+  background: var(--ds-color-surface-muted);
+}
+
+.ds-segmented__item {
+  border: none;
+  border-radius: var(--ds-radius-md);
+  background: transparent;
+  color: var(--ds-color-text-muted);
+  font-family: inherit;
+  cursor: pointer;
+  transition:
+    background var(--ds-duration-fast),
+    color var(--ds-duration-fast);
+}
+
+.ds-segmented--sm .ds-segmented__item {
+  padding: var(--ds-space-1) var(--ds-space-2);
+  font-size: var(--ds-font-size-xs);
+}
+
+.ds-segmented--md .ds-segmented__item {
+  padding: var(--ds-space-2) var(--ds-space-3);
+  font-size: var(--ds-font-size-sm);
+}
+
+.ds-segmented__item:hover {
+  color: var(--ds-color-text);
+}
+
+.ds-segmented__item--active {
+  background: var(--ds-color-surface);
+  color: var(--ds-color-primary);
+  font-weight: var(--ds-font-weight-semibold);
+  box-shadow: var(--ds-shadow-md);
+}

@@ -1,0 +1,37 @@
+.ds-icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  border-radius: var(--ds-radius-sm);
+  background: transparent;
+  color: var(--ds-color-text-muted);
+  font-family: inherit;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    color var(--ds-duration-fast),
+    background var(--ds-duration-fast);
+}
+
+.ds-icon-button:hover {
+  background: var(--ds-color-primary-soft);
+  color: var(--ds-color-accent);
+}
+
+.ds-icon-button--sm {
+  width: var(--ds-size-control-sm);
+  height: var(--ds-size-control-sm);
+  font-size: var(--ds-font-size-md);
+}
+
+.ds-icon-button--md {
+  width: var(--ds-size-control-md);
+  height: var(--ds-size-control-md);
+  font-size: var(--ds-font-size-xl);
+}
+
+.ds-icon-button--active {
+  color: var(--ds-color-accent);
+}

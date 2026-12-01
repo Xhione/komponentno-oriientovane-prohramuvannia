@@ -1,0 +1,85 @@
+.ds-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ds-space-2);
+  border: var(--ds-size-border) solid transparent;
+  border-radius: var(--ds-radius-md);
+  font-family: inherit;
+  font-weight: var(--ds-font-weight-semibold);
+  line-height: var(--ds-line-height-tight);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background var(--ds-duration-fast),
+    border-color var(--ds-duration-fast),
+    color var(--ds-duration-fast);
+}
+
+.ds-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ds-button--sm {
+  min-height: var(--ds-size-control-sm);
+  padding: 0 var(--ds-space-3);
+  font-size: var(--ds-font-size-sm);
+}
+
+.ds-button--md {
+  min-height: var(--ds-size-control-md);
+  padding: 0 var(--ds-space-4);
+  font-size: var(--ds-font-size-md);
+}
+
+.ds-button--lg {
+  min-height: var(--ds-size-control-lg);
+  padding: 0 var(--ds-space-6);
+  font-size: var(--ds-font-size-lg);
+}
+
+.ds-button--full {
+  width: 100%;
+}
+
+.ds-button--primary {
+  background: var(--ds-color-primary);
+  color: var(--ds-color-on-primary);
+}
+
+.ds-button--primary:hover:not(:disabled) {
+  background: var(--ds-color-primary-hover);
+}
+
+.ds-button--secondary {
+  border-color: var(--ds-color-border-strong);
+  background: var(--ds-color-surface);
+  color: var(--ds-color-text);
+}
+
+.ds-button--secondary:hover:not(:disabled) {
+  border-color: var(--ds-color-primary);
+  color: var(--ds-color-primary);
+}
+
+.ds-button--ghost {
+  background: transparent;
+  color: var(--ds-color-text-muted);
+}
+
+.ds-button--ghost:hover:not(:disabled) {
+  background: var(--ds-color-primary-soft);
+  color: var(--ds-color-primary);
+}
+
+.ds-button--danger {
+  background: var(--ds-color-danger);
+  color: var(--ds-color-on-primary);
+}
+
+.ds-button--danger:hover:not(:disabled) {
+  background: var(--ds-color-danger-soft);
+  color: var(--ds-color-danger);
+}

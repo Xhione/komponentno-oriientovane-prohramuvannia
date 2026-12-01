@@ -1,0 +1,53 @@
+.ds-grid {
+  margin: 0;
+  padding: 0;
+}
+
+.ds-grid--auto {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(var(--ds-grid-min), 100%), 1fr));
+}
+
+.ds-grid--min-sm {
+  --ds-grid-min: var(--ds-size-column-sm);
+}
+
+.ds-grid--min-md {
+  --ds-grid-min: var(--ds-size-column-md);
+}
+
+.ds-grid--min-lg {
+  --ds-grid-min: var(--ds-size-column-lg);
+}
+
+.ds-grid--row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.ds-grid--column {
+  display: flex;
+  flex-direction: column;
+}
+
+.ds-grid--gap-1 { gap: var(--ds-space-1); }
+.ds-grid--gap-2 { gap: var(--ds-space-2); }
+.ds-grid--gap-3 { gap: var(--ds-space-3); }
+.ds-grid--gap-4 { gap: var(--ds-space-4); }
+.ds-grid--gap-6 { gap: var(--ds-space-6); }
+.ds-grid--gap-8 { gap: var(--ds-space-8); }
+
+.ds-grid--align-start { align-items: flex-start; }
+.ds-grid--align-center { align-items: center; }
+.ds-grid--align-end { align-items: flex-end; }
+.ds-grid--align-stretch { align-items: stretch; }
+
+.ds-grid--justify-start { justify-content: flex-start; }
+.ds-grid--justify-center { justify-content: center; }
+.ds-grid--justify-end { justify-content: flex-end; }
+.ds-grid--justify-between { justify-content: space-between; }
+
+/* Елемент на всю ширину батьківської сітки */
+.ds-grid > .ds-span-full {
+  grid-column: 1 / -1;
+}

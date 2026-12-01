@@ -1,0 +1,45 @@
+/* Спільні стилі для полів вводу (Input, Select) — однаковий вигляд по всьому застосунку. */
+.ds-control {
+  width: 100%;
+  border: var(--ds-size-border) solid var(--ds-color-border-strong);
+  border-radius: var(--ds-radius-md);
+  background: var(--ds-color-surface);
+  color: var(--ds-color-text);
+  font-family: inherit;
+  transition: border-color var(--ds-duration-fast);
+}
+
+.ds-control::placeholder {
+  color: var(--ds-color-text-muted);
+}
+
+.ds-control:hover:not(:disabled) {
+  border-color: var(--ds-color-primary);
+}
+
+.ds-control:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ds-control--sm {
+  height: var(--ds-size-control-sm);
+  padding: 0 var(--ds-space-2);
+  font-size: var(--ds-font-size-sm);
+}
+
+.ds-control--md {
+  height: var(--ds-size-control-md);
+  padding: 0 var(--ds-space-3);
+  font-size: var(--ds-font-size-md);
+}
+
+.ds-control--lg {
+  height: var(--ds-size-control-lg);
+  padding: 0 var(--ds-space-4);
+  font-size: var(--ds-font-size-lg);
+}
+
+.ds-control--invalid {
+  border-color: var(--ds-color-danger);
+}
